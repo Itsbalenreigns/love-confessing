@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confession</title>
+
+    <!-- CSS  -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="confetti-container"></div>
+    <div class="floating-hearts"></div>
+    
+    <div class="container">
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p class="progress-text" id="progressText">Step 1 of 5</p>
+        
+        <!-- Step 1: Greeting Message -->
+        <div class="step step1" id="step1" style="display: block;">
+            <div class="heart-decoration">💕</div>
+            <h1 class="greeting-title pulse-glow">Dear my beautiful</h1>
+            <p class="greeting-text bounce-in">I need to tell you something that's been burning in my heart...</p>
+            <p class="greeting-text slide-up" style="font-size: 14px; margin-top: 30px; opacity: 0.9;">Something beautiful that I can't keep inside anymore</p>
+            <button class="btn-next btn-glow" onclick="goToStep(2)">I'm ready 💕</button>
+        </div>
+
+        <!-- Step 2: First Message -->
+        <div class="step step2" id="step2" style="display: none;">
+            <div class="floating-emoji">💭</div>
+            <h1 class="step-title scale-bounce">Every moment with you...</h1>
+            <p class="step-text wobble">...is like a beautiful dream I never want to wake up from. Your smile lights up my entire world, your laughter is the sweetest melody I've ever heard. When I look into your eyes, I see my future, my happiness, my everything. You make me believe in magic, in destiny, in true love. Without you, my world would be empty and colorless. ✨</p>
+            <button class="btn-next btn-glow" onclick="goToStep(1)">← Back</button>
+            <button class="btn-next btn-glow" onclick="goToStep(3)">There's more 💕</button>
+        </div>
+
+        <!-- Step 3: Second Message -->
+        <div class="step step3" id="step3" style="display: none;">
+            <div class="floating-emoji" style="animation-delay: 0.3s;">💖</div>
+            <h1 class="step-title rotate-in">You are my...</h1>
+            <p class="step-text flip-in">...first thought when I wake up and my last thought before I sleep. You are the reason I smile every day, the warmth that fills my heart, the light that guides me through darkness. Your kindness touches my soul, your intelligence inspires me, your beauty takes my breath away. I cherish every moment we spend together, every conversation, every shared silence. You complete me in ways I never knew were possible. 🌟</p>
+            <button class="btn-next btn-glow" onclick="goToStep(2)">← Back</button>
+            <button class="btn-next btn-glow" onclick="goToStep(4)">Keep going 💕</button>
+        </div>
+
+        <!-- Step 4: Third Message -->
+        <div class="step step4" id="step4" style="display: none;">
+            <div class="floating-emoji" style="animation-delay: 0.6s;">💗</div>
+            <h1 class="step-title heartbeat">The truth is...</h1>
+            <p class="step-text zoom-in">...I have fallen deeply, completely, and irrevocably in love with you. You are not just someone I love - you are my best friend, my confidant, my partner in crime, my soulmate. Every day with you feels like a blessing, every moment without you feels like eternity. I want to hold your hand through life's journey, support your dreams, wipe away your tears, and celebrate your victories. You are my forever, my always, my love. 💝</p>
+            <button class="btn-next btn-glow" onclick="goToStep(3)">← Back</button>
+            <button class="btn-next btn-glow" onclick="goToStep(5)">The final step 💕</button>
+        </div>
+
+        <!-- Step 5: The Big Question -->
+        <div class="step step5 final-step" id="step5" style="display: none;">
+            <div class="fireworks"></div>
+            <h1 class="step-title final-title shake">💍 Will You Be My Forever? 💍</h1>
+            <p class="step-text final-text rainbow-text">Will you be my girlfriend? Let me love you, cherish you, and make you feel special every single day. Together, we'll create memories that last a lifetime, face challenges as a team, and build a future filled with love, laughter, and endless happiness. I promise to be your rock, your biggest fan, and your partner in every adventure life brings. 💕</p>
+            <div class="button-group">
+                <button class="btn-yes btn-special" onclick="onYes()">YES! I love you too! 💕</button>
+                <button class="btn-no btn-next" onclick="goToStep(4)">Not yet...</button>
+            </div>
+        </div>
+        
+        <!-- Yes Response -->
+        <div class="step step-celebration" id="celebration" style="display: none;">
+            <div class="big-hearts">💕 💖 💗</div>
+            <h1 class="celebration-title">You Made Me The Happiest! 🎉</h1>
+            <p class="celebration-text" id="celebrationText"></p>
+            <button class="btn-next btn-special" onclick="goToStep(1)">Start Over 💕</button>
+        </div>
+    </div>
+
+    <!-- SCRIPT JS  -->
+    <script src="js/script.js"></script>
+</body>
+</html>
